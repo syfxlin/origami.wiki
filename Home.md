@@ -4,7 +4,7 @@
 
 ---
 
-* [开始使用]()
-* [更新日志]()
-* [FAQ]()
+* [开始使用](https://github.com/syfxlin/origami/wiki/开始使用)
+* [更新日志](https://github.com/syfxlin/origami/wiki/更新日志)
+* [FAQ](https://github.com/syfxlin/origami/wiki/FAQ)
 * [issues](https://github.com/syfxlin/origami/issues)
