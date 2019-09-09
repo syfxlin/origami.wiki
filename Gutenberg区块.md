@@ -20,3 +20,6 @@
 
 ## Git 卡片区块
 
+用来直接在文章中显示Git信息的区块，[Theme介绍](https://blog.ixk.me/theme-origami.html)中就有一个Git区块，直接看比较好理解。
+
+目前支持Github和GitLab两种Git仓库，其他暂不支持。
