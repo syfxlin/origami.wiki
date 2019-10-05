@@ -10,9 +10,13 @@
 
   A：v2版本已不存在此问题
 
+* Q: 评论无法加载成功？无法使用实时搜索？
+
+  A: 请先检查是否关闭REST API，若您关闭了请开启，请确定`站点url/wp-json`能正常返回数据，Nginx时候需要一些设置才能正常工作。
+
 * Q: 主题是否支持Markdown编辑器？
  
-  A: v2版本已内置Markdown编辑器，支持补全和一些xkeditor支持的功能
+  A: v2版本已内置Markdown编辑器，支持补全和一些[xkeditor](https://xkeditor.ixk.me)支持的功能
 
 * Q: 是否会开放Live Chat公用的服务端？
 
