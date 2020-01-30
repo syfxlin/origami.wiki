@@ -2,9 +2,4 @@
 
 > 如纸一般轻快。
 
----
-
-* [开始使用](https://github.com/syfxlin/origami/wiki/开始使用)
-* [更新日志](https://github.com/syfxlin/origami/wiki/更新日志)
-* [FAQ](https://github.com/syfxlin/origami/wiki/FAQ)
-* [issues](https://github.com/syfxlin/origami/issues)
+文档已迁移至：https://doc.ixk.me/origami/
